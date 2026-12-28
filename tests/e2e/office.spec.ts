@@ -9,7 +9,9 @@ import { DATA_DIR, HOME_DIR } from '../../playwright.config';
 function watchErrors(page: Page) {
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
-  page.on('console', (m) => { if (m.type() === 'error' && !/favicon/i.test(m.text())) errors.push(m.text()); });
+  // the art is built from the user's own copy of a game (scripts/vn-assets.py): a fresh clone has none, and says so
+  const noArt = (url: string) => url.includes('/assets/vn/');
+  page.on('console', (m) => { if (m.type() === 'error' && !/favicon/i.test(m.text()) && !noArt(m.location().url)) errors.push(m.text()); });
   return errors;
 }
 
