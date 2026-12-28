@@ -1,11 +1,10 @@
 name: Online demo
 
-# Publishes the demo office (a static site, no server) to GitHub Pages on every push to main.
+# Publishes the demo office (a static site, no server) to GitHub Pages, by hand only: the art is built from your own
+# copy of a game and is not in this repository, so a site built here shows the office without its characters.
 # One-time setup: Settings → Pages → Build and deployment → Source: GitHub Actions.
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -24,8 +23,8 @@ jobs:
     name: Build the demo site
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -39,7 +38,7 @@ jobs:
         env:
           REPO: ${{ github.event.repository.name }}
           OWNER: ${{ github.repository_owner }}
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: demo-site
 
@@ -52,4 +51,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

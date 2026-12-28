@@ -2,6 +2,8 @@
 
 English · [Tiếng Việt](README.vi.md)
 
+[![CI](https://github.com/byocao/agent-office/actions/workflows/ci.yml/badge.svg)](https://github.com/byocao/agent-office/actions/workflows/ci.yml)
+
 Your Claude Code sessions as characters on a side-view pixel stage. Each session has a holographic workstation: it
 types while it works, hops with a "!" when it waits for you, does its special move on a commit and, while it rests,
 lives a life of its own (up on a platform, a coffee at the cart, a chat or a sparring match with someone else). Click

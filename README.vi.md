@@ -2,6 +2,8 @@
 
 [English](README.md) · Tiếng Việt
 
+[![CI](https://github.com/byocao/agent-office/actions/workflows/ci.yml/badge.svg)](https://github.com/byocao/agent-office/actions/workflows/ci.yml)
+
 Các phiên Claude Code thành nhân vật trên sân khấu pixel nhìn ngang. Mỗi phiên có một màn hình hologram: đang làm thì
 gõ phím, chờ duyệt thì nhảy kèm dấu "!", commit thì tung chiêu, nghỉ thì tự sống (nhảy lên bục, ra xe cà phê, tán gẫu hay
 đấu tập với người khác). Bấm vào ai để mở cảnh visual novel: Live2D, AI đang làm gì từng bước, câu trả lời gần nhất và ô
