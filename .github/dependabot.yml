@@ -9,6 +9,12 @@ updates:
         patterns: ['*']
         update-types: [minor, patch]
     ignore:
+      # typescript-eslint, which the lint step uses, does not take TypeScript 6.1 or later yet
+      - dependency-name: typescript
+        versions: ['>=6.1']
+      # the types follow the Node version the project runs on
+      - dependency-name: '@types/node'
+        update-types: [version-update:semver-major]
       # the Live2D renderer (pixi-live2d-display) works with PixiJS 6 only
       - dependency-name: pixi.js
         update-types: [version-update:semver-major]

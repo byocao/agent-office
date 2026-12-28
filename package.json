@@ -40,11 +40,11 @@
     "@types/node": "22.20.8",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "eslint": "9.39.5",
+    "eslint": "^10.17.0",
     "eslint-config-next": "16.5.3",
     "gifenc": "1.0.3",
     "pngjs": "7.0.0",
-    "typescript": "5.9.3"
+    "typescript": "~6.0.3"
   },
   "overrides": {
     "gh-pages": "^6.3.0"
